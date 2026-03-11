@@ -26,7 +26,7 @@ class _CharacterScreenState extends State<CharacterScreen> {
       controller: _searchtextcontroller,
       cursorColor: Mycolors.myyelloew,
       decoration: InputDecoration(
-        hintText: 'Find a character',
+        hintText: 'Find aa character',
         border: InputBorder.none,
         hintStyle: TextStyle(color: Mycolors.mygray,fontSize: 18)
       ),
